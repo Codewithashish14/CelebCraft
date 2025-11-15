@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CelebCraft</title>
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div><button id="backBtn" class="btn">← Back</button></div>
+    <div class="title">CelebCraft</div>
+    <div>
+      <button id="saveBtn" class="btn">Save</button>
+      <button id="downloadBtn" class="btn ghost">Download</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h4>All Page</h4>
+      <div id="thumbs" class="thumbs" aria-hidden="false"></div>
+      <button class="customize">Customize Pages</button>
+    </aside>
+
+    <main class="workspace">
+      <div class="stage-wrap">
+        <button id="prev" class="nav" aria-label="Prev">‹</button>
+        <div id="stage" class="stage" aria-label="stage"></div>
+        <button id="next" class="nav" aria-label="Next">›</button>
+      </div>
+      <div id="paginator" class="paginator" aria-hidden="false"></div>
+    </main>
+
+    <aside class="editor">
+      <div class="editor-card">
+        <h3 id="panelTitle">Blessing 1</h3>
+
+        <div class="controls">
+          <button id="addText" class="btn">Add Text</button>
+          <button id="removeText" class="btn ghost">Remove</button>
+        </div>
+
+        <label>Selected text content</label>
+        <textarea id="txtContent" placeholder="Click a text box to edit..."></textarea>
+
+        <div class="row">
+          <label>Font</label>
+          <select id="fontFamily" aria-label="Font family">
+            <option value="Cinzel, serif">Cinzel</option>
+            <option value="Roboto, sans-serif">Roboto</option>
+            <option value="Arial, sans-serif">Arial</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <label>Size</label>
+          <input id="fontSize" type="range" min="12" max="140" value="24">
+          <span id="sizeVal">24</span> px
+        </div>
+
+        <div class="row">
+          <label>Color</label>
+          <input id="fontColor" type="color" value="#3b2c26">
+        </div>
+
+      </div>
+    </aside>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
